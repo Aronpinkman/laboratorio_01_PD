@@ -91,9 +91,8 @@ Para subir este proyecto a un repositorio público en GitHub:
    - Entra a [github.com/new](https://github.com/new).
    - Crea un repositorio público llamado, por ejemplo, `prolog-supervivencia-isla`.
 
-3. **Vincular el repositorio remoto y subirlo:**
+3. **Subir al repositorio:**
    ```bash
-   git branch -M main
-   git remote add origin https://github.com/TU_USUARIO/TU_REPOSITORIO.git
    git push -u origin main
    ```
+
